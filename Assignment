@@ -1,0 +1,102 @@
+# Program 1: Count odd and even numbers until user enters 0
+
+odd_count = 0
+even_count = 0
+
+while True:
+    num = int(input("Enter a number (0 to stop): "))
+
+    if num == 0:
+        break
+    elif num % 2 == 0:
+        even_count += 1
+    else:
+        odd_count += 1
+
+print("Odd numbers entered:", odd_count)
+print("Even numbers entered:", even_count)
+
+
+
+
+
+
+# Program 2: Calculate pyramid layers based on number of blocks
+
+blocks = int(input("Enter number of blocks: "))
+
+layers = 0
+used_blocks = 0
+next_layer_blocks = 1
+
+while used_blocks + next_layer_blocks <= blocks:
+    used_blocks += next_layer_blocks
+    layers += 1
+    next_layer_blocks += 1
+
+print("Number of layers:", layers)
+
+
+
+
+
+
+# Program 3: Student names and grades stored in lists
+
+students = []
+grades = []
+
+while True:
+    name = input("Enter student name (or 'done' to stop): ")
+
+    if name.lower() == "done":
+        break
+
+    grade = float(input("Enter grade: "))
+
+    students.append(name)
+    grades.append(grade)
+
+# Display all student names
+print("\nAll Students:")
+for student in students:
+    print(student)
+
+# Display all grades
+print("\nAll Grades:")
+for grade in grades:
+    print(grade)
+
+# Display students with their grades
+print("\nStudents with Grades:")
+for i in range(len(students)):
+    print(students[i], "-", grades[i])
+
+# Optional Sorting
+ascending = sorted(grades)
+descending = sorted(grades, reverse=True)
+
+print("\nGrades in Ascending Order:")
+print(ascending)
+
+print("\nGrades in Descending Order:")
+print(descending)
+
+
+
+
+
+
+
+# Program 4: Print only consonants in uppercase
+
+word = input("Enter a word: ").upper()
+vowels = "AEIOU"
+
+result = ""
+
+for char in word:
+    if char.isalpha() and char not in vowels:
+        result += char
+
+print("Output:", result)
